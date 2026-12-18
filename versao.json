@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.23",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.23.apk",
-  "notas": "Gastos compartilhados: quem pagou e quem já acertou a sua parte.",
-  "minimo": 23
+  "versionCode": 24,
+  "versionName": "1.0.24",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.24.apk",
+  "notas": "Excluir uma conta paga também apaga o gasto do pagamento.",
+  "minimo": 24
 }
