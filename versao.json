@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.26",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.26.apk",
-  "notas": "Compras no cartão: escolha de quem é (sua, de um controle compartilhado ou de uma pessoa).",
-  "minimo": 26
+  "versionCode": 27,
+  "versionName": "1.0.27",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.27.apk",
+  "notas": "Compras no cartão de outra pessoa aparecem como fatura no controle compartilhado.",
+  "minimo": 27
 }
