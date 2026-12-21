@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.27",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.27.apk",
-  "notas": "Compras no cartão de outra pessoa aparecem como fatura no controle compartilhado.",
-  "minimo": 27
+  "versionCode": 28,
+  "versionName": "1.0.28",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.28.apk",
+  "notas": "Limite de tentativas no login e senha mais forte para contas novas.",
+  "minimo": 28
 }
