@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.29.apk",
-  "notas": "Visão geral mostra como o previsto do fim do mês é calculado.",
-  "minimo": 29
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.30.apk",
+  "notas": "Corrige 'Sessão inválida' na Visão geral depois de trocar a senha.",
+  "minimo": 30
 }
