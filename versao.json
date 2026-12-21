@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.25",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.25.apk",
-  "notas": "Acerto líquido: nos controles compartilhados, quem deve mais transfere só a diferença.",
-  "minimo": 25
+  "versionCode": 26,
+  "versionName": "1.0.26",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.26.apk",
+  "notas": "Compras no cartão: escolha de quem é (sua, de um controle compartilhado ou de uma pessoa).",
+  "minimo": 26
 }
