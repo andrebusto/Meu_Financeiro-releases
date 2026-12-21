@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.28",
-  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.28.apk",
-  "notas": "Limite de tentativas no login e senha mais forte para contas novas.",
-  "minimo": 28
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "apk": "https://raw.githubusercontent.com/andrebusto/Meu_Financeiro-releases/main/apk/Centavio-1.0.29.apk",
+  "notas": "Visão geral mostra como o previsto do fim do mês é calculado.",
+  "minimo": 29
 }
